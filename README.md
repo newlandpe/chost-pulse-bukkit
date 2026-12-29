@@ -1,3 +1,5 @@
+<img src=".github/logo.png" align="right" width="128" alt="ChostPulse logo">
+
 # ChostPulse - Bukkit/Spigot Plugin
 
 ChostPulse is a lightweight telemetry bridge for Bukkit and Spigot-based servers, designed to synchronize real-time performance metrics with the ChostPulse monitoring network. It utilizes an asynchronous architecture to ensure that data collection and transmission never interfere with the server's main tick loop or player experience.
